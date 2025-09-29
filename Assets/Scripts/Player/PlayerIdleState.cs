@@ -1,0 +1,34 @@
+using UnityEngine;
+using System.Collections;
+using System.Collections.Generic;
+
+public class PlayerIdleState : PlayerGroundedState
+{
+    public PlayerIdleState(Player _player, PlayerStateMachine _stateMachine, string _animBoolName): base(_player, _stateMachine, _animBoolName)
+    {
+
+    }
+
+    public override void Enter()
+    {
+        base.Enter();
+        
+    }
+
+
+    public override void Exit()
+    {
+        base.Exit();
+    }
+
+    public override void Update()
+    {
+        player.Stop();
+        base.Update();
+        if (xInput != 0 && !player.IsBusy)
+        {
+            stateMachine.ChangeState(player.moveState);
+        }
+       
+    }
+}

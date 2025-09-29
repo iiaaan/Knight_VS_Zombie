@@ -1,0 +1,39 @@
+# =============== #
+# Unity generated #
+# =============== #
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+Records/
+
+# Avoid PackageCache (too big, rebuildable)
+[Pp]ackage[Cc]ache/
+
+# =============== #
+# Visual Studio / IDE #
+# =============== #
+.vscode/
+.vs/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.vsconfig
+
+# =============== #
+# OS generated #
+# =============== #
+.DS_Store
+Thumbs.db
